@@ -1,0 +1,83 @@
+@charset "utf-8";
+
+*{
+	direction: rtl;
+	margin: 0;
+	padding: 0;
+}
+
+body{
+	overflow: hidden;
+}
+img[name="tank1"]{
+	position: absolute;
+	left: 0px;
+	bottom: 8px;
+	display: none;
+}
+img[name="toop1"]{
+	position: absolute;
+    left: 150px;
+    bottom: 25px;
+    width: 15px;
+	display: none;
+}
+img[name="tank2"]{
+	position: absolute;
+	right: 0px;
+	bottom: 8px;
+	display: none;
+}
+img[name="toop2"]{
+	position: absolute;
+    right: 150px;
+    bottom: 25px;
+    width: 15px;
+	display: none;
+}
+.left{
+	width: 4px;
+	height: 100%;
+	position: fixed;
+	background-color: black;
+	top: 0;
+	left: 340px;
+}
+.left2{
+	width: 4px;
+	height: 100%;
+	position: fixed;
+	background-color: black;
+	top: 0;
+	right: 340px;
+}
+#score{
+	position: fixed;
+    top: 15px;
+    left: 15px;
+    background-color: mediumpurple;
+    border-radius: 5px;
+    padding: 2px;
+    text-align: center;
+    font-size: 22px;
+    width: 80px;
+    height: 32px;
+    line-height: 32px;
+	font-weight: bold;
+	color: chartreuse;
+}
+#score2{
+	position: fixed;
+    top: 15px;
+    right: 15px;
+    background-color: gold;
+    border-radius: 5px;
+    padding: 2px;
+    text-align: center;
+    font-size: 22px;
+    width: 80px;
+    height: 32px;
+    line-height: 32px;
+	font-weight: bold;
+	color: tomato;
+}
